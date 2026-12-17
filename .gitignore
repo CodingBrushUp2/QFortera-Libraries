@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/target/
+artifacts/
+.idea/
+.vscode/
+*.user
+*.class
+*.jar
+*.nupkg
