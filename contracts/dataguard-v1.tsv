@@ -1,0 +1,24 @@
+allowlisted	method=GET;status=200;elapsedMs=35	elapsedMs=35;method=GET;status=200
+unknown-secrets	method=POST;authorization=Bearer fake-token;cookie=fake;password=fake;email=demo@example.invalid	method=POST
+case-sensitive-key	Method=GET;status=200	status=200
+case-sensitive-value	method=get	
+unknown-value	method=DELETE	
+range-min	status=100;elapsedMs=0	elapsedMs=0;status=100
+range-max	status=599;elapsedMs=600000	elapsedMs=600000;status=599
+range-outside	status=600;elapsedMs=600001	
+negative	elapsedMs=-1	
+positive-sign	elapsedMs=+1	
+leading-zero	status=0200	
+decimal	status=200.0	
+overflow	elapsedMs=9999999999	
+nonascii-digit	status=２００	
+newline-injection	method=GET\nFORGED;status=200	status=200
+carriage-return	method=GET\r	
+null	method=~;status=~	
+empty	method=;status=	
+unknown-key-only	cardNumber=0000000000000000	
+long-value	method=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA	
+empty-input		
+key-injection	method\n=GET;status=201	status=201
+literal-in-number	status=GET	
+whitespace	method= GET;status=200 	
